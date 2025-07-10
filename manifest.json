@@ -1,0 +1,24 @@
+{
+  "dxt_version": "0.1",
+  "name": "prd-generator",
+  "display_name": "Simple PRD Generator",
+  "version": "1.0.0",
+  "description": "Generate PRDs from README files",
+  "author": {
+    "name": "Joe Njenga"
+  },
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/server/index.js"]
+    }
+  },
+  "tools": [
+    {
+      "name": "generate_prd_from_readme",
+      "description": "Generate a PRD from README file"
+    }
+  ]
+}

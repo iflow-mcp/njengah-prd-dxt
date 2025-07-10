@@ -1,5 +1,7 @@
 # PRD Generator - Claude Desktop Extension
 
+![PRD Generator Screenshot](images/prd-txt.png)
+
 A simple Claude Desktop Extension (DXT) that generates Product Requirements Documents (PRDs) from README files with a single click.
 
 ## Features
